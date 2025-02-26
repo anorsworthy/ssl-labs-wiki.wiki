@@ -1,0 +1,1 @@
+https://github.com/anorsworthy/ssl-labs-wiki/blob/ee4575ecb5eda5d9d6cb06713fe0ed366f09a8c5/SSL-and-TLS-Deployment-Best-Practices.md
